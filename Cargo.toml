@@ -1,5 +1,8 @@
+[package]
 name = "mcm"
 description = "A mimi cluster manager."
 authors = ["<irfanghat@gmail.com> Irfan Ghat"]
 edition = "2018"
 version = "1.95.1"
+
+[dependencies]
